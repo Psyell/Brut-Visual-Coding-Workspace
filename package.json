@@ -1,0 +1,15 @@
+{
+  "name": "brut-workspace",
+  "version": "6.3.1",
+  "private": true,
+  "description": "Brut Studio — offline-first visual coding workspace, structured source edition",
+  "author": "Soheil Shahijani (Psyell)",
+  "homepage": "https://github.com/Psyell",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "dev": "npm run build && npm start",
+    "test": "node --test tests/build.test.mjs"
+  }
+}

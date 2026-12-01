@@ -1,0 +1,11 @@
+const wasmButton=document.createElement('button');wasmButton.id='wasmTest';wasmButton.textContent='آزمون عددی WASM';wasmButton.title='اجرای IR عددی محدود در WebAssembly، نه اجرای کد دلخواه';$('audit').after(wasmButton);wasmButton.onclick=testNumericLocal;
+// Keep unsupported combinations disabled, including after AI requests.
+const cap6=updateCap;updateCap=function(){cap6();const ai=$('engine').value==='ai';$('generate').disabled=!!S.abort||(ai?!S.ai.endpoint:!capability());};
+// Correct file-to-converter language selection; avoid using the project language for README.
+$('toConvert').replaceWith($('toConvert').cloneNode(true));bind('toConvert',()=>{const ext=S.active.split('.').pop().toLowerCase(),aliases={mjs:'js',cjs:'js',htm:'html',yml:'yaml',cc:'cpp',cxx:'cpp'};const lang=aliases[ext]||ext;if(!L(lang))return toast('فرمت این فایل در مبدل پشتیبانی نمی‌شود.');resetConversion();$('source').value=$('code').value;$('sourceLang').value=lang;showView('convert');updateConvertCap();});
+// Preserve all project options and restore consistent UI after opening a snapshot.
+const snapshot6=projectSnapshot;projectSnapshot=function(...args){const p=snapshot6(...args);p.options={engine:$('engine').value,tests:$('tests').checked,readme:$('readme').checked,standard:$('standard').value,complexity:$('complexity').value,runtime:$('runtime').value,validate:$('validate').checked,errors:$('errors').checked};return p;};
+const restore6=restoreProject;restoreProject=function(p){if(S.dirty&&!confirm('ویرایش ذخیره‌نشده جایگزین شود؟'))return;S.dirty=false;restore6(p);const o=p.options||{};for(const id of ['tests','readme','validate','errors'])if(typeof o[id]==='boolean')$(id).checked=o[id];for(const id of ['engine','standard','complexity','runtime'])if(typeof o[id]==='string'&&([...($(id).options||[])].some(x=>x.value===o[id])||$(id).tagName==='INPUT'))$(id).value=o[id];updateStack();showView('build');mobile('output');updateDraftStatus();};
+const render6=renderCode;renderCode=function(){render6();const ext=S.active.split('.').pop().toLowerCase();$('toConvert').disabled=!$('code').value||!(L(({mjs:'js',cjs:'js',htm:'html',yml:'yaml',cc:'cpp',cxx:'cpp'})[ext]||ext));wasmButton.disabled=!$('code').value||!(astFile()||numericSources.includes(ext)||['pl','ps1'].includes(ext));};
+updateCap();renderCode();
+

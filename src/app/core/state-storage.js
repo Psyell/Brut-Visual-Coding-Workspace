@@ -1,0 +1,3 @@
+function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').hidden=true,3400);}
+function load(k,d){try{return JSON.parse(localStorage.getItem('codeos.'+k))??d;}catch{return d;}}function store(k,v){try{localStorage.setItem('codeos.'+k,JSON.stringify(v));return true;}catch{toast('ذخیره محلی در دسترس نیست.');return false;}}
+const S={template:'function',files:{},active:'',note:'',history:load('history',[]),ai:load('ai',{endpoint:'',provider:'OpenAI',model:'',temperature:.2}),abort:null,undo:[],redo:[],view:'build',font:12,formCache:{}};
