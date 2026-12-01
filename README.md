@@ -1,3 +1,29 @@
+
+<h1 align="center">Brut</h1>
+
+<p align="center">
+  Offline-First Visual Development Workspace
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/brut-showcase.png"
+       alt="Brut Workspace Showcase"
+       width="850">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-6.3.1-315BFF">
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E">
+  <img src="https://img.shields.io/badge/Offline-First-39D98A">
+  <img src="https://img.shields.io/badge/AI-Optional-C4B5FD">
+  <img src="https://img.shields.io/badge/Price-Free-315BFF">
+</p>
+
+<p align="center">
+  Designed & Developed by
+  <a href="https://github.com/Psyell">Soheil Shahijani</a>
+</p>
+
 # Brut — Structured Source Edition
 
 Brut Studio · Soheil Shahijani (Psyell) · v6.3.1 source distribution
